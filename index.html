@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<link rel="stylesheet" href="style.css" />
+	<link
+            href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500;600&display=swap"
+            rel="stylesheet"
+    />
+	<title> Sudhish's Terminal </title>
+</head>
+<body>
+	<!-- Splash Screen -->
+	<div class="splash-screen">
+		<div class="splash-content">
+			<span class="prompt-symbol">sudhish@terminal$</span>
+			<span id="typewriter"></span>
+			<span class="terminal-cursor"></span>
+		</div>
+	</div>
+	<!-- Main Content -->
+	<div class="main-content">
+		<div class="prompt">
+			<span class="prompt-symbol">sudhish@terminal$</span>
+			<span class="command">./welcome.sh</span>
+		</div>
+
+		<!-- Welcome Section -->
+		<div id="welcome" class="welcome">
+			<h1 class="heading">SUDHISH'S TERMINAL</h1>
+			<p class="quote">"Yesterday you said tomorrow."</p>
+		</div>
+		<!-- Navigation Menu -->
+		<nav class="nav">
+			<span class="nav-item" onclick="showSection('about')">about</span>
+			<span class="nav-item" onclick="showSection('projects')">projects</span>
+			<span class="nav-item" onclick="showSection('links')">links</span>
+			<span class="nav-item" onclick="showSection('notes')">leave note</span>
+			<span class="nav-item" onclick="showSection('welcome')">home</span>
+		</nav>
+
+		<!-- About section -->
+		<div id="about" class="section">
+			<h1>ABOUT_ME</h1>
+			<div class="info-grid">
+				<div class="info-label">name:</div>
+				<div class="info-value">M Sudhishkumar</div>
+				<div class="info-label">languages:</div>
+				<div class="info-value">Python, Javascript</div>
+				<div class="info-label">tools:</div>
+				<div class="info-value">Git, Linux, VS Code</div>
+				<div class="info-label">education:</div>
+				<div class="info-value">
+					B.Tech in Computer Science and Engineering (Data Science) @ SRMIST, Kattankulathur
+				</div>
+			</div>
+			<p style="margin-top:20px; color: #ccc">
+				Hey, I'm Sudhish, a passionate developer and tech enthusiast.
+				I love building projects that solve real world problems.
+				I like diving into tech and tinkering with stuff.
+				If it's something I can break or tinker I'm in.
+			</p>
+		</div>
+		<!-- Projects Section -->
+		<div id="projects" class="section">
+			<h1	>MY_PROJECTS</h1>
+			<div class="project-item">
+				<div class="project-title">Ascii Image Generator</div>
+				<div class="project-link">	
+					<a href="https://github.com/Sudhishhh/Ascii-image-generator" target="_blank" class="link-item">github repo</a>
+				</div>
+					A simple python script that converts images to ascii art.
+				</div>
+			</div>
+		</div>
+		<!-- Links Section -->
+		<div id="links" class="section">
+			<h1>LINKS</h1>
+			<a href="https://github.com/Sudhishhh" target="_blank" class="link-item">GitHub</a>
+			<a href="https://www.linkedin.com/in/sudhishkumar-m/" target="_blank" class="link-item">LinkedIn</a>
+			<a href="mailto:msudhish2006@gmail.com" class="link-item">Email</a>
+		</div>
+		<!-- Leave a Note Section -->
+		<div id="notes" class="section">
+			<h1>LEAVE_A_NOTE</h1>
+			<form>
+				<textarea
+					name="message"
+					placeholder="Type your message here..."
+					required
+				></textarea>
+				<button type="submit">SEND</button>
+			</form>
+		</div>
+	</div>
+	<!-- JavaScript Linking-->
+	<script src="script.js"></script>
+</body>
+</html>
+
